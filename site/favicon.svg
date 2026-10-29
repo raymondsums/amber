@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Favicon: the Orb as one ember disc with a single soft highlight (pick 1028-220836 A).
+       In a dark tab it shrinks a little and sits in its halo, as the Orb does on dark grounds. -->
+  <defs>
+    <radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F0D19B" stop-opacity=".9"/><stop offset="100%" stop-color="#F0D19B" stop-opacity="0"/></radialGradient>
+    <radialGradient id="h" cx="50%" cy="50%" r="50%"><stop offset="55%" stop-color="#CE8B33" stop-opacity=".55"/><stop offset="100%" stop-color="#CE8B33" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .halo { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .halo { display: inline; }
+      .orb { transform: translate(50px, 50px) scale(.857) translate(-50px, -50px); }
+    }
+  </style>
+  <circle class="halo" cx="50" cy="50" r="50" fill="url(#h)"/>
+  <g class="orb">
+    <circle cx="50" cy="50" r="42" fill="#CE8B33"/>
+    <ellipse cx="40" cy="38" rx="16" ry="13" fill="url(#s)"/>
+  </g>
+</svg>
