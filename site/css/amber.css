@@ -457,7 +457,6 @@ body.splashing{ overflow:hidden; }
    ink rules and plain lists; Amber's light is only the thin glowing bar beside what Amber said or did. */
 .appcol .phone{ width:290px; }
 .phone .bk{ position:absolute; top:0; left:0; width:375px; height:790px; zoom:.7734; background:#FFFFFF; color:#1D1815; font-family:'Inter Tight',system-ui,sans-serif; }
-.appgrid.focusing .appcol, .appgrid.focusing .appcol:not(.focus){ opacity:1; }
 @media (max-width:920px){ .appcol .phone{ width:290px; transform:none; margin-bottom:0; } }
 .phone .bk .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#000;z-index:5}
 .phone .bk .sb{position:absolute;top:0;left:0;right:0;height:54px;display:flex;justify-content:space-between;align-items:center;padding:4px 30px 0 40px;font-size:16px;font-weight:620;z-index:4}
