@@ -451,3 +451,62 @@ footer .legal{ font-size:12px; color:var(--stone); }
 @keyframes splashFill{ to{ clip-path:inset(0 0 0 0); } }
 body.splashing{ overflow:hidden; }
 @media (prefers-reduced-motion: reduce){ .splash-word{ color:var(--ink); } .splash-word::after{ animation:none; content:none; } }
+
+/* ---------- app screens: "Type does the work" (pick 1120-010246 B, 2026-11-20) ----------
+   Each mockup draws a 375x790 screen, zoomed to the phone's 290px width. No Orb on screen; big Inter Tight titles,
+   ink rules and plain lists; Amber's light is only the thin glowing bar beside what Amber said or did. */
+.appcol .phone{ width:290px; }
+.phone .bk{ position:absolute; top:0; left:0; width:375px; height:790px; zoom:.7734; background:#FFFFFF; color:#1D1815; font-family:'Inter Tight',system-ui,sans-serif; }
+.appgrid.focusing .appcol, .appgrid.focusing .appcol:not(.focus){ opacity:1; }
+@media (max-width:920px){ .appcol .phone{ width:290px; transform:none; margin-bottom:0; } }
+.phone .bk .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#000;z-index:5}
+.phone .bk .sb{position:absolute;top:0;left:0;right:0;height:54px;display:flex;justify-content:space-between;align-items:center;padding:4px 30px 0 40px;font-size:16px;font-weight:620;z-index:4}
+.phone .bk .sb .sic{display:flex;gap:6px;align-items:center}
+.phone .bk .sb svg{fill:currentColor}
+.phone .bk .scr{position:absolute;inset:54px 0 84px;overflow:hidden}
+.phone .bk .tabs{position:absolute;left:0;right:0;bottom:0;height:84px;display:flex;justify-content:space-around;padding:10px 24px 0}
+.phone .bk .tabs span{display:flex;flex-direction:column;align-items:center;gap:4px;width:72px;font-size:11px;font-weight:600}
+.phone .bk .tabs svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.phone .bk .tabs i{font-style:normal}
+.phone .bk .home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;z-index:6}
+.phone .bk .orb{border-radius:50%;background:radial-gradient(circle at 42% 33%, #FCE3B4 0%, #EAB05E 34%, #D18E38 68%, #A0641F 100%);flex:none}
+.phone .bk svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.phone .bk{background:#FFFFFF;color:#1D1815}
+.phone .bk .home{background:#1D1815}
+.phone .bk .tabs{background:#FFFFFF;border-top:1px solid #1D1815;color:#A49985;padding-top:12px}
+.phone .bk .tabs .on{color:#1D1815}
+.phone .bk .tabs svg{display:none}
+.phone .bk .tabs span{font-size:13px;font-weight:620;letter-spacing:.02em;gap:8px}
+.phone .bk .tabs span::after{content:"";width:5px;height:5px;border-radius:50%}
+.phone .bk .tabs .on::after{background:#1D1815}
+.phone .bk .scr{padding:0 24px}
+.phone .bk .eb{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6E6455;margin-top:26px}
+.phone .bk h2{font-size:44px;font-weight:620;letter-spacing:-.035em;line-height:1;margin:8px 0 22px}
+.phone .bk .rule{height:2px;background:#1D1815}
+.phone .bk .tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:15px 0 15px 16px;border-bottom:1px solid #E9E4D9;position:relative}
+.phone .bk .tr b{font-size:17px;font-weight:620;letter-spacing:-.015em}
+.phone .bk .tr em{font-style:normal;font-size:13px;color:#6E6455;align-self:center}
+.phone .bk .tr span{grid-column:1/-1;font-size:14.5px;color:#6E6455;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone .bk .glow{position:absolute;left:0;top:15px;bottom:15px;width:3px;border-radius:2px;background:linear-gradient(#FCE3B4,#EAB05E 40%,#D18E38);box-shadow:0 0 10px rgba(234,176,94,.7)}
+.phone .bk .tr.new em{color:#96541F;font-weight:620}
+.phone .bk .tr .glow{grid-column:auto;left:0}
+.phone .bk .sec{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #1D1815;padding-top:10px;margin-top:4px}
+.phone .bk .sec span{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6E6455}
+.phone .bk .sec a{font-size:13px;font-weight:620;color:#96541F;text-decoration:none}
+.phone .bk .bl{font-size:21px;font-weight:500;letter-spacing:-.015em;line-height:1.3;padding:10px 0 0}
+.phone .bk .bl b{font-weight:620}
+.phone .bk .bl p{padding:5px 0}
+.phone .bk .ex{padding:18px 0 4px}
+.phone .bk .who{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6E6455;margin-bottom:4px}
+.phone .bk .say{font-size:16px;line-height:1.45;margin-bottom:14px;position:relative}
+.phone .bk .say.am{padding-left:16px}
+.phone .bk .say.am .glow{top:3px;bottom:3px}
+.phone .bk .k{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #E9E4D9;font-size:16px}
+.phone .bk .k i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1.6px #1D1815;flex:none}
+.phone .bk .search{display:flex;gap:8px;align-items:center;border-bottom:2px solid #1D1815;height:42px;color:#6E6455;font-size:16px;margin-bottom:6px}
+.phone .bk .vr{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #E9E4D9}
+.phone .bk .vr .tx{flex:1}
+.phone .bk .vr b{display:block;font-size:17px;font-weight:500;letter-spacing:-.01em}
+.phone .bk .vr span{font-size:13px;color:#6E6455}
+.phone .bk .del{font-size:13px;font-weight:620;color:#6E6455}
+.phone .bk .foot{font-size:13px;color:#6E6455;padding:14px 0}
