@@ -81,7 +81,7 @@
   }
   const wake = () => { if (!raf && near) { last = performance.now(); raf = requestAnimationFrame(tick); } };
   addEventListener('scroll', wake, { passive: true });
-  new ResizeObserver(() => { if (model && (canvas.clientWidth !== W || canvas.clientHeight !== H)) { size(); wake(); } }).observe(canvas);
+  new ResizeObserver(() => { if (model && (canvas.clientWidth !== W || canvas.clientHeight !== H)) { size(); if (prog) draw(now = goal()); } }).observe(canvas);
   still.addEventListener('change', () => { now = -1; wake(); });
   let started = false;
   new IntersectionObserver(e => { near = e[e.length - 1].isIntersecting; if (near && !started) { started = true; load().catch(() => {}); } if (near) wake(); else if (lit) { film.pause(); lit = false; now = -1; } }, { rootMargin: '100% 0px' }).observe(sec);
