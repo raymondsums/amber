@@ -236,7 +236,7 @@ if (finPicker) {
       const t0 = performance.now(), dur = 1300;
       const tick = (now) => {
         const p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-        el.textContent = (to % 1 ? (from + (to - from) * e).toFixed(1) : Math.round(from + (to - from) * e)) + suffix;
+        el.textContent = Math.round(from + (to - from) * e) + suffix;
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
