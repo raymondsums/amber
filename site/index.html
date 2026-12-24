@@ -160,6 +160,29 @@
   </div>
 </section>
 
+<!-- INSIDE: the drawing of its parts closes up and becomes the photo (js/inside.js) -->
+<section class="inside">
+  <div class="wrap">
+    <div class="shead rev">
+      <p class="eyebrow">Inside</p>
+      <h2 class="sweep">Small outside. Busy inside.</h2>
+      <p class="lead sweep">Two mics, a speaker, a battery, and its own radio, in a disc 48&nbsp;mm across and 9&nbsp;mm thin.</p>
+    </div>
+  </div>
+  <div class="intrack">
+    <div class="instage">
+      <div class="inphoto"><video src="img/inside.mp4" poster="img/inside.jpg" muted loop playsinline preload="none" aria-label="The finished Amber pendant resting on linen, its glass warming with light"></video></div>
+      <img class="instill" src="img/drawing.webp" alt="" width="1100" height="1400" loading="lazy">
+      <canvas role="img" aria-label="A line drawing of Amber with its parts pulled apart: the glass on top, then the twist ring, the lights, the board, the battery and speaker, and the ceramic body."></canvas>
+      <span class="inname" data-part="glass" aria-hidden="true"><b>Glass</b></span>
+      <span class="inname r" data-part="ring" aria-hidden="true"><b>Twist ring</b></span>
+      <span class="inname" data-part="leds" aria-hidden="true"><b>67 lights</b></span>
+      <span class="inname" data-part="battery" aria-hidden="true"><b>Battery</b></span>
+      <span class="inname r" data-part="ceramic_side" aria-hidden="true"><b>Ceramic</b></span>
+    </div>
+  </div>
+</section>
+
 <!-- TRUST CODA -->
 <section class="tight" style="padding-top:0">
   <div class="wrap centerline rev">
@@ -173,8 +196,8 @@
 <section class="tight" style="padding-top:0">
   <div class="wrap rev">
     <div class="statline">
-      <div><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#1D1815" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="13" width="25" height="14" rx="3.5"/><path d="M35 18 v4"/><rect x="10" y="16" width="12" height="8" rx="1.5" fill="#D3903A" stroke="none"/></svg></div><b data-count="2" data-suffix=" d">2 d</b><span>battery life</span></div>
-      <div><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#1D1815" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 9 C18 9 10 17 10 27 v3 h3 c10 0 18 -8 18 -20 a15 15 0 0 0 -1 -1 z"/><path d="M12 28 L28 12" stroke="#D3903A"/><path d="M16 24 h6 M20 19 h5"/></svg></div><b data-count="12" data-suffix=" g">12 g</b><span>lighter than a house key</span></div>
+      <div><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#1D1815" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="13" width="25" height="14" rx="3.5"/><path d="M35 18 v4"/><rect x="10" y="16" width="12" height="8" rx="1.5" fill="#D3903A" stroke="none"/></svg></div><b data-count="2" data-suffix=" d">2 d</b><span>estimated battery</span></div>
+      <div><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#1D1815" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 9 C18 9 10 17 10 27 v3 h3 c10 0 18 -8 18 -20 a15 15 0 0 0 -1 -1 z"/><path d="M12 28 L28 12" stroke="#D3903A"/><path d="M16 24 h6 M20 19 h5"/></svg></div><b data-count="27" data-suffix=" g">27 g</b><span>about five quarters</span></div>
       <div><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#1D1815" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 27 h12 c1 0 1.4 -1.2 .7 -1.9 C25 23 25 21 25 18.5 a5 5 0 0 0 -10 0 c0 2.5 0 4.5 -1.7 6.6 c-.7 .7 -.3 1.9 .7 1.9 z"/><path d="M18 30.5 a2.2 2.2 0 0 0 4 0"/><path d="M9 9 L31 31" stroke="#D3903A"/></svg></div><b data-count="0" data-from="12">0</b><span>distractions</span></div>
     </div>
   </div>
@@ -208,5 +231,6 @@
 </footer>
 
 <script src="js/amber.js"></script>
+<script src="js/inside.js" defer></script>
 </body>
 </html>
