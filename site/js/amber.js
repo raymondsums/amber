@@ -43,10 +43,10 @@ if (pendantDemo) {
   const cap = document.getElementById('statecap');
   const caps = {
     idle: "<strong>Idle.</strong> Amber cannot hear you. Hold it to begin.",
-    listening: "<strong>Listening.</strong> Amber light fills the glass and pulses, only while your fingers hold it.",
+    listening: "<strong>Listening.</strong> A warm glow grows from the middle and pulses, only while your fingers hold it.",
     thinking: "<strong>Thinking.</strong> A thin ring of amber circles the rim.",
     speaking: "<strong>Speaking.</strong> The rim glows in rhythm with each word, so you can see who's talking.",
-    open: "<strong>Standby mode.</strong> A low amber wash across the glass, listening for the wake word, visible to everyone in the room.",
+    open: "<strong>Standby mode.</strong> A small ember in the middle, listening for the wake word.",
     muted: "<strong>Muted.</strong> Ring twisted, notch misaligned, glass white. The microphones are physically disconnected."
   };
   const order = ['idle','listening','thinking','speaking','open','muted'];

@@ -146,20 +146,21 @@ section.tight{ padding-block:clamp(40px,6vw,72px); }
   transition:filter .5s ease-out; }
 .pendant.muted .face{ filter:brightness(.94) saturate(.9); }
 .pendant .light{ position:absolute; inset:7.5%; border-radius:50%; overflow:hidden; }
+/* the middle lights: warm in the centre, gone before the edge. The edge is only for thinking and speaking */
 .pendant .fill{ position:absolute; inset:0; border-radius:50%;
-  background:radial-gradient(circle at 45% 38%, #FFE3AE 0%, #EFAF52 45%, #D3903A 100%);
-  opacity:0; transition:opacity .5s ease-out; }
+  background:radial-gradient(closest-side, #FBB143 0%, #FCB54A 16%, rgba(253,186,84,.93) 30%, rgba(253,192,98,.76) 44%, rgba(254,200,116,.5) 58%, rgba(254,208,136,.25) 71%, rgba(255,216,154,.08) 83%, rgba(255,220,164,0) 93%);
+  opacity:0; scale:.12; transition:opacity .5s ease-out, scale .7s cubic-bezier(.22,1,.36,1); }
 .pendant .arc{ position:absolute; inset:2.5%; border-radius:50%; opacity:0; transition:opacity .4s ease-out;
   background:conic-gradient(from 0deg, rgba(211,144,58,0) 0% 62%, rgba(211,144,58,.3) 72%, #E9A94E 84%, #FFD98F 90%, rgba(211,144,58,0) 97%);
   -webkit-mask:radial-gradient(closest-side, transparent 85%, #000 88%); mask:radial-gradient(closest-side, transparent 85%, #000 88%); }
 .pendant .ringp{ position:absolute; inset:2.5%; border-radius:50%; opacity:0; transition:opacity .4s ease-out;
   background:conic-gradient(#E9A94E, #FFD98F, #D3903A, #FFD98F, #E9A94E);
   -webkit-mask:radial-gradient(closest-side, transparent 85%, #000 88%); mask:radial-gradient(closest-side, transparent 85%, #000 88%); }
-.pendant[data-state="listening"] .fill{ opacity:1; animation:breathe 4s ease-in-out infinite; }
-.pendant[data-state="open"] .fill{ opacity:.3; }
+.pendant[data-state="listening"] .fill{ opacity:1; scale:1; animation:hear 4s ease-in-out infinite; }
+.pendant[data-state="open"] .fill{ opacity:1; scale:.32; }
 .pendant[data-state="thinking"] .arc{ opacity:1; animation:spin 1.7s linear infinite; }
 .pendant[data-state="speaking"] .ringp{ opacity:1; animation:speak 1.3s ease-in-out infinite; }
-@keyframes breathe{ 0%,100%{ filter:brightness(1);} 50%{ filter:brightness(1.14);} }
+@keyframes hear{ 0%,100%{ transform:scale(.8);} 22%{ transform:scale(1);} 38%{ transform:scale(.88);} 58%{ transform:scale(1.04);} 78%{ transform:scale(.86);} }   /* grows and settles, like a voice */
 @keyframes spin{ to{ transform:rotate(360deg);} }
 @keyframes speak{ 0%,100%{ opacity:.5;} 30%{ opacity:1;} 55%{ opacity:.65;} 78%{ opacity:.95;} }
 @media (prefers-reduced-motion: reduce){ .pendant .fill,.pendant .arc,.pendant .ringp{ animation:none !important; } }
