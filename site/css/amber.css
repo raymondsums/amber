@@ -146,7 +146,7 @@ section.tight{ padding-block:clamp(40px,6vw,72px); }
   transition:filter .5s ease-out; }
 .pendant.muted .face{ filter:brightness(.94) saturate(.9); }
 .pendant .light{ position:absolute; inset:7.5%; border-radius:50%; overflow:hidden; }
-/* listening: a wide soft glow, brightest in the middle, gone before the metal ring. Standby: the same glow, dimmer and still. Never a small dot in the middle (Ray, 24 Dec) */
+/* listening: a wide soft glow, brightest in the middle, gone before the metal ring. Standby has no light at all (Ray, 24 Dec) */
 .pendant .fill, .pendant .fill::after{ content:""; position:absolute; inset:0; border-radius:50%; }
 .pendant .fill{ opacity:0; transition:opacity .6s ease-out;
   background:radial-gradient(closest-side,rgba(255,186,72,1.000) 0.0%,rgba(255,185,71,0.997) 6.4%,rgba(255,184,70,0.984) 12.9%,rgba(255,183,68,0.960) 19.3%,rgba(255,182,67,0.923) 25.8%,rgba(255,182,66,0.874) 32.2%,rgba(255,181,64,0.813) 38.6%,rgba(255,180,63,0.742) 45.1%,rgba(255,179,62,0.663) 51.5%,rgba(255,178,61,0.577) 57.9%,rgba(255,177,60,0.487) 64.4%,rgba(255,176,58,0.397) 70.8%,rgba(255,176,57,0.307) 77.2%,rgba(255,175,56,0.221) 83.7%,rgba(255,174,54,0.140) 90.1%,rgba(255,173,53,0.066) 96.6%,rgba(255,172,52,0.000) 103.0%); }
@@ -158,8 +158,6 @@ section.tight{ padding-block:clamp(40px,6vw,72px); }
 .pendant .ringp{ position:absolute; inset:2.5%; border-radius:50%; opacity:0; transition:opacity .4s ease-out;
   background:conic-gradient(#E9A94E, #FFD98F, #D3903A, #FFD98F, #E9A94E);
   -webkit-mask:radial-gradient(closest-side, transparent 85%, #000 88%); mask:radial-gradient(closest-side, transparent 85%, #000 88%); }
-.pendant[data-state="open"] .fill{ opacity:.46; }
-.pendant[data-state="open"] .fill::after{ opacity:.3; }
 .pendant[data-state="listening"] .fill{ opacity:1; animation:swell 5s ease-in-out infinite; }
 .pendant[data-state="listening"] .fill::after{ animation:swellmid 5s ease-in-out infinite; }
 .pendant[data-state="thinking"] .arc{ opacity:1; animation:spin 1.7s linear infinite; }

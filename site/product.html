@@ -85,7 +85,7 @@
     <div class="shead rev">
       <p class="eyebrow">The privacy dial</p>
       <h2 class="sweep">You control how much it hears.</h2>
-      <p class="lead sweep">Three ways to listen, and the light always shows which one is on. Tap to talk, free up your hands, or switch it off.</p>
+      <p class="lead sweep">Three ways to listen, and you choose which one is on. Tap to talk, free up your hands, or switch it off.</p>
     </div>
     <div class="bento">
       <div class="tile rev">
@@ -120,8 +120,8 @@
     </div>
     <div class="split">
       <div class="txt rev">
-        <p class="body sweep" style="font-size:16.5px; max-width:46ch">The middle light and the microphones share one switch. If Amber can hear you, the middle glows. If the middle is dark, it can't.</p>
-        <p class="body sweep" style="font-size:16.5px; max-width:46ch; margin-top:14px">No settings to trust, no policy to read. <strong>Anyone can just look.</strong></p>
+        <p class="body sweep" style="font-size:16.5px; max-width:46ch">When Amber is listening to you, the middle glows. When it's waiting for its name, there's no light. Twist the ring and the microphones lose power.</p>
+        <p class="body sweep" style="font-size:16.5px; max-width:46ch; margin-top:14px">No settings to trust, no policy to read. <strong>The ring is the proof.</strong></p>
       </div>
       <div class="vis rev centerline">
         <style>
@@ -136,17 +136,17 @@
 .ls3 .ic{ width:15px; height:15px; flex:none; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
 .ls3 .row.hot{ color:var(--fire); }
 .ls3 .lamp{ width:9px; height:9px; border-radius:50%; flex:none; box-shadow:inset 0 0 0 1.5px currentColor; }
-.ls3 .lamp.full{ background:radial-gradient(circle, currentColor 2.9px, transparent 3.3px); } .ls3 .lamp.half{ position:relative; } .ls3 .lamp.half::after{ content:""; position:absolute; inset:0; border-radius:50%; background:currentColor; opacity:.42; }
+.ls3 .lamp.full{ background:radial-gradient(circle, currentColor 2.9px, transparent 3.3px); }
 .ls3cap{ margin-top:18px; font-size:13.5px; color:var(--haze); }
 .ls3cap strong{ color:var(--moon); font-weight:600; }
 @media (max-width:420px){ .ls3{ gap:8px; } .ls3 figure{ padding:18px 6px 14px; border-radius:16px; } .ls3 .row{ font-size:11.5px; flex-direction:column; gap:3px; } }
 </style>
-        <div class="ls3" role="img" aria-label="Three pendant states. Muted: microphone off, glass dark. Standby: listening only for the wake word, a soft, low glow from the middle. Listening: microphone on, a brighter glow that swells from the middle.">
+        <div class="ls3" role="img" aria-label="Three pendant states. Muted: microphone off, glass dark. Standby: listening only for the wake word, no light. Listening: microphone on, a warm glow that swells from the middle.">
           <figure><div class="glowwrap"><div class="pendant muted" data-state="idle" style="--pw:min(96px,24vw)" aria-hidden="true"><span class="mutering"><span class="notch"></span></span><div class="face"></div><div class="light"><div class="fill"></div></div></div></div><figcaption><b>Muted</b><span class="row"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="2.5" width="6" height="10" rx="3"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5M3 3l14 14"/></svg>Mic off</span><span class="row"><i class="lamp"></i>Dark</span></figcaption></figure>
-          <figure><div class="glowwrap soft"><div class="pendant " data-state="open" style="--pw:min(96px,24vw)" aria-hidden="true"><span class="mutering"><span class="notch"></span></span><div class="face"></div><div class="light"><div class="fill"></div></div></div></div><figcaption><b>Standby</b><span class="row hot"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="2.5" width="6" height="10" rx="3"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5"/></svg>Wake word</span><span class="row hot"><i class="lamp half"></i>Low glow</span></figcaption></figure>
+          <figure><div class="glowwrap soft"><div class="pendant " data-state="open" style="--pw:min(96px,24vw)" aria-hidden="true"><span class="mutering"><span class="notch"></span></span><div class="face"></div><div class="light"><div class="fill"></div></div></div></div><figcaption><b>Standby</b><span class="row hot"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="2.5" width="6" height="10" rx="3"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5"/></svg>Wake word</span><span class="row"><i class="lamp"></i>No light</span></figcaption></figure>
           <figure><div class="glowwrap on"><div class="pendant " data-state="listening" style="--pw:min(96px,24vw)" aria-hidden="true"><span class="mutering"><span class="notch"></span></span><div class="face"></div><div class="light"><div class="fill"></div></div></div></div><figcaption><b>Listening</b><span class="row hot"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="2.5" width="6" height="10" rx="3"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5"/></svg>Mic on</span><span class="row hot"><i class="lamp full"></i>Warm glow</span></figcaption></figure>
         </div>
-        <p class="ls3cap">If the middle glows, <strong>it can hear you.</strong></p>
+        <p class="ls3cap">If the ring is twisted, <strong>it can't hear you.</strong></p>
       </div>
     </div>
     <div class="bento" style="margin-top:clamp(28px,4vw,44px)">
@@ -221,7 +221,7 @@
       </details>
       <details>
         <summary>Can it hear the people around me?</summary>
-        <p>Amber hears what you ask it to. It doesn't record rooms, meetings, or other people. Capture is always something you do on purpose, and whenever the microphones are open, the middle of the glass glows.</p>
+        <p>Amber hears what you ask it to. It doesn't record rooms, meetings, or other people. Capture is always something you do on purpose, and while Amber is listening to you, the middle of the glass glows.</p>
       </details>
       <details>
         <summary>How long does the battery last?</summary>

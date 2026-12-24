@@ -46,7 +46,7 @@ if (pendantDemo) {
     listening: "<strong>Listening.</strong> A warm glow grows from the middle and pulses, only while your fingers hold it.",
     thinking: "<strong>Thinking.</strong> A thin ring of amber circles the rim.",
     speaking: "<strong>Speaking.</strong> The rim glows in rhythm with each word, so you can see who's talking.",
-    open: "<strong>Standby mode.</strong> A soft, low glow from the middle, listening for the wake word.",
+    open: "<strong>Standby mode.</strong> No light. The microphones are on, waiting for the wake word.",
     muted: "<strong>Muted.</strong> Ring twisted, notch misaligned, glass white. The microphones are physically disconnected."
   };
   const order = ['idle','listening','thinking','speaking','open','muted'];
