@@ -535,3 +535,26 @@ body.splashing{ overflow:hidden; }
   .instage canvas, .instill{ height:min(86svh,760px); bottom:auto; }
   .inphoto{ position:relative; opacity:1; }
 }
+
+/* ---------- how it works: the parts, and what each one does ---------- */
+.parts{ position:relative; max-width:900px; margin:0 auto; --h:680px; }
+.partsfig{ position:relative; height:var(--h); aspect-ratio:530.6/929.7; margin:0 auto; }
+.partsfig img, .partsfig svg{ position:absolute; inset:0; width:100%; height:100%; }
+.partsfig svg{ overflow:visible; }
+.partsfig path{ fill:none; stroke:#CFC6B7; stroke-width:1; vector-effect:non-scaling-stroke; }
+.parts ul{ list-style:none; }
+.parts li{ position:absolute; top:var(--y); width:200px; margin-top:-.75em; font-size:14.5px; line-height:1.5; }
+.parts li.l{ right:calc(50% + var(--h)*.313); text-align:right; }
+.parts li.r{ left:calc(50% + var(--h)*.313); }
+.parts li b{ display:block; font-weight:500; color:#7A7163; }
+.parts li span{ display:block; color:var(--umber); text-wrap:balance; }
+@media (max-width:860px){
+  /* names stay beside the drawing; the sentences move below it, in the same order */
+  .parts{ --h:min(100vw,560px); }
+  .parts li.l, .parts li.r{ position:static; width:auto; margin:0; display:grid; grid-template-columns:84px 1fr; gap:14px; padding:11px 0; border-bottom:1px solid var(--hair); font-size:15px; text-align:left; }
+  .parts ul{ max-width:520px; margin:28px auto 0; }
+  .parts li span{ text-wrap:pretty; }
+  .parts li::before{ position:absolute; top:calc(var(--h)*var(--f)); content:attr(data-n) / ''; font-size:12px; font-weight:500; line-height:1; margin-top:-6px; color:#7A7163; white-space:nowrap; }
+  .parts li.l::before{ right:calc(50% + var(--h)*.313); }
+  .parts li.r::before{ left:calc(50% + var(--h)*.313); }
+}
