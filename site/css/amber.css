@@ -146,13 +146,11 @@ section.tight{ padding-block:clamp(40px,6vw,72px); }
   transition:filter .5s ease-out; }
 .pendant.muted .face{ filter:brightness(.94) saturate(.9); }
 .pendant .light{ position:absolute; inset:7.5%; border-radius:50%; overflow:hidden; }
-/* listening: a wide soft glow, brightest in the middle, gone before the metal ring. Standby: a soft steady ember (Ray's pick, 24 Dec) */
-.pendant .light::before, .pendant .fill, .pendant .fill::after{ content:""; position:absolute; inset:0; border-radius:50%; }
-.pendant .light::before{ opacity:0; transition:opacity .7s ease-out;
-  background:radial-gradient(closest-side,rgba(250,168,62,.92),rgba(251,176,74,.8) 10%,rgba(252,186,92,.58) 20%,rgba(253,198,116,.34) 31%,rgba(254,212,146,.15) 43%,rgba(255,224,176,.04) 55%,rgba(255,228,184,0) 64%); }
+/* listening: a wide soft glow, brightest in the middle, gone before the metal ring. Standby: the same glow, dimmer and still. Never a small dot in the middle (Ray, 24 Dec) */
+.pendant .fill, .pendant .fill::after{ content:""; position:absolute; inset:0; border-radius:50%; }
 .pendant .fill{ opacity:0; transition:opacity .6s ease-out;
   background:radial-gradient(closest-side,rgba(255,186,72,1.000) 0.0%,rgba(255,185,71,0.997) 6.4%,rgba(255,184,70,0.984) 12.9%,rgba(255,183,68,0.960) 19.3%,rgba(255,182,67,0.923) 25.8%,rgba(255,182,66,0.874) 32.2%,rgba(255,181,64,0.813) 38.6%,rgba(255,180,63,0.742) 45.1%,rgba(255,179,62,0.663) 51.5%,rgba(255,178,61,0.577) 57.9%,rgba(255,177,60,0.487) 64.4%,rgba(255,176,58,0.397) 70.8%,rgba(255,176,57,0.307) 77.2%,rgba(255,175,56,0.221) 83.7%,rgba(255,174,54,0.140) 90.1%,rgba(255,173,53,0.066) 96.6%,rgba(255,172,52,0.000) 103.0%); }
-.pendant .fill::after{ opacity:.8;
+.pendant .fill::after{ opacity:.8; transition:opacity .6s ease-out;
   background:radial-gradient(closest-side at 46% 41%,rgba(255,238,184,0.850) 0.0%,rgba(255,236,180,0.845) 6.2%,rgba(255,235,176,0.828) 12.5%,rgba(255,233,173,0.795) 18.8%,rgba(255,232,169,0.746) 25.0%,rgba(255,230,165,0.683) 31.2%,rgba(255,228,162,0.609) 37.5%,rgba(255,227,158,0.527) 43.8%,rgba(255,225,154,0.442) 50.0%,rgba(255,223,150,0.358) 56.2%,rgba(255,222,146,0.279) 62.5%,rgba(255,220,143,0.207) 68.8%,rgba(255,218,139,0.146) 75.0%,rgba(255,217,135,0.094) 81.2%,rgba(255,215,132,0.054) 87.5%,rgba(255,214,128,0.023) 93.8%,rgba(255,212,124,0.000) 100.0%); }
 .pendant .arc{ position:absolute; inset:2.5%; border-radius:50%; opacity:0; transition:opacity .4s ease-out;
   background:conic-gradient(from 0deg, rgba(211,144,58,0) 0% 62%, rgba(211,144,58,.3) 72%, #E9A94E 84%, #FFD98F 90%, rgba(211,144,58,0) 97%);
@@ -160,7 +158,8 @@ section.tight{ padding-block:clamp(40px,6vw,72px); }
 .pendant .ringp{ position:absolute; inset:2.5%; border-radius:50%; opacity:0; transition:opacity .4s ease-out;
   background:conic-gradient(#E9A94E, #FFD98F, #D3903A, #FFD98F, #E9A94E);
   -webkit-mask:radial-gradient(closest-side, transparent 85%, #000 88%); mask:radial-gradient(closest-side, transparent 85%, #000 88%); }
-.pendant[data-state="open"] .light::before{ opacity:1; }
+.pendant[data-state="open"] .fill{ opacity:.46; }
+.pendant[data-state="open"] .fill::after{ opacity:.3; }
 .pendant[data-state="listening"] .fill{ opacity:1; animation:swell 5s ease-in-out infinite; }
 .pendant[data-state="listening"] .fill::after{ animation:swellmid 5s ease-in-out infinite; }
 .pendant[data-state="thinking"] .arc{ opacity:1; animation:spin 1.7s linear infinite; }
